@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Tracker - Suivi en temps réel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚌 Bus Tracker Maroua</h1>
+            <p>Suivi en temps réel de votre localisation</p>
+        </header>
+
+        <div class="info-panel">
+            <div class="info-card">
+                <h3>📍 Localisation actuelle</h3>
+                <p id="current-location">Chargement...</p>
+            </div>
+            <div class="info-card">
+                <h3>🎯 Prochaine agence</h3>
+                <p id="next-agency">Chargement...</p>
+            </div>
+            <div class="info-card">
+                <h3>📏 Distance</h3>
+                <p id="distance">-- km</p>
+            </div>
+            <div class="info-card">
+                <h3>⚡ Vitesse</h3>
+                <p id="speed">-- km/h</p>
+            </div>
+            <div class="info-card">
+                <h3>⏱️ ETA</h3>
+                <p id="eta">--:--</p>
+            </div>
+        </div>
+
+        <div id="map"></div>
+
+        <div class="controls">
+            <button id="update-location-btn" class="btn">🔄 Mettre à jour la localisation</button>
+            <button id="center-map-btn" class="btn">🎯 Centrer la carte</button>
+        </div>
+
+        <div class="agencies-list">
+            <h3>📋 Agences touristiques à proximité</h3>
+            <ul id="agencies-ul"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
